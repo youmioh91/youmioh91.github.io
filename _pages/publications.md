@@ -125,6 +125,10 @@ toc:
     “Reported exceptional Siberian methane increases call for more data.”  
     *Science*, under review.
 
+15. Dong, R., Sun, Y., Chen, S., **Oh, Y.**, Liu, L., Xie, Y., and Jia, X.  
+    “A global high-resolution monthly soil methane uptake dataset from 1979 to 2025.”  
+    *Scientific Data*, under review. 🤖
+    
 
 ## 2026
 
